@@ -2,14 +2,13 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
-import { BrowserRouter } from 'react-router-dom'
-import { MainContext } from './Component/MainContext.jsx'
+import { CountriesProvider } from './provider/CountriesProvider.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <MainContext>
+    <CountriesProvider>
       <App />
-    </MainContext>
+    </CountriesProvider>
       
   </StrictMode>,
 )

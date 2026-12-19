@@ -1,9 +1,9 @@
-import React, { useContext, useEffect, useState } from 'react'
+import React, { useContext, useState } from 'react'
 import NavBar from './NavBar'
 import Hero from './Hero'
 import CountryGrid from './CountryGrid';
 import CountryDetail from './CountryDetail';
-import {countryContext} from './MainContext'
+import {countryContext} from '../AppContext'
 
 
 function SearchBar() {
@@ -23,7 +23,7 @@ function SearchBar() {
   return (
     <div className="mx-5 mb-7 flex items-center gap-3 sm:mx-auto sm:max-w-[800px]">
       {/* Input ka apna dabba: icon + input */}
-      <div className="flex flex-1 items-center gap-3 rounded-xl border border-[#e3ebf2] bg-white px-5 py-3 shadow-sm">
+      <div className="flex flex-1 items-center gap-3 rounded-xl border border-line bg-card px-5 py-3 shadow-sm">
         <span className="text-[#0f8f8f]">🔍</span>
         <input
           type="text"

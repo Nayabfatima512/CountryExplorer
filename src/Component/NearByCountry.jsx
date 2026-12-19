@@ -1,5 +1,5 @@
 import { useContext, useEffect, useState } from "react";
-import { countryContext } from "./MainContext";
+import { countryContext } from "../AppContext";
 
 export default function NearByCountry() {
   const {country, setCountry } = useContext(countryContext);
@@ -40,12 +40,12 @@ export default function NearByCountry() {
   if (!country) return null;
 
   return (
-    <section className="mt-5 rounded-xl bg-white p-6 shadow-sm">
-      <h3 className="mb-3.5 text-[15px] font-semibold text-[#1e3a5f]">Nearby Countries</h3>
+    <section className="mt-5 rounded-xl bg-card p-6 shadow-sm">
+      <h3 className="mb-3.5 text-[15px] font-semibold text-ink">Nearby Countries</h3>
 
       {loading && <p className="text-sm">Loading...</p>}
       {!loading && nearby.length === 0 && (
-        <p className="text-sm text-[#7d8ea3]">No bordering countries.</p>
+        <p className="text-sm text-muted">No bordering countries.</p>
       )}
 
       <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
@@ -53,7 +53,7 @@ export default function NearByCountry() {
           <button
             key={n.codes?.alpha_3}
             onClick={() => setCountry(n)}
-            className="flex cursor-pointer items-center gap-2 rounded-lg border border-[#e3ebf2] p-3 text-left text-xs"
+            className="flex cursor-pointer items-center gap-2 rounded-lg border border-line p-3 text-left text-xs"
           >
             {n.flag?.url_svg ? (
               <img className="h-[18px] w-[26px] object-cover" src={n.flag.url_svg} alt="" />

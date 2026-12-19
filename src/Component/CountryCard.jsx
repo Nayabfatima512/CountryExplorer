@@ -4,7 +4,7 @@ export default function CountryCard({name,code,flag,emoji ,capital,region,onView
   return (
  
 
-    <article className="rounded-xl bg-white p-5 shadow-sm">
+    <article className="rounded-xl bg-card p-5 shadow-sm">
       <div className="flex items-center gap-3.5">
         {flag?(
           <img className="h-[34px] w-12 rounded object-cover" src={flag} alt='' />)
@@ -14,8 +14,8 @@ export default function CountryCard({name,code,flag,emoji ,capital,region,onView
         }
         
         <div>
-          <h3 className="text-[15px] font-semibold text-[#1e3a5f]">{name}</h3>
-          <span className="text-xs text-[#7d8ea3]">{code}</span>
+          <h3 className="text-[15px] font-semibold text-ink">{name}</h3>
+          <span className="text-xs text-muted">{code}</span>
         </div>
       </div>
 

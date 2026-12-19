@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { useContext } from 'react';
-import { countryContext } from './MainContext';
+import { countryContext } from '../AppContext';
 import {
   MapContainer,
   TileLayer,
@@ -35,7 +35,7 @@ const {country} = useContext(countryContext)
   return (
     <div className="mt-8">
 
-      <h2 className="mb-4 text-xl font-bold text-[#1e3a5f]">
+      <h2 className="mb-4 text-xl font-bold text-ink">
         Country Location
       </h2>
 

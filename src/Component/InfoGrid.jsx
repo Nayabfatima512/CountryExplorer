@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { countryContext } from "./MainContext";
+import { countryContext } from "../AppContext";
 
 export default function InfoGrid() {
   const {country} = useContext(countryContext)
@@ -40,8 +40,8 @@ export default function InfoGrid() {
             {item.icon}
           </span>
           <div>
-            <small className="text-[13px] text-[#7d8ea3]">{item.label}</small>
-            <p className="text-sm font-medium text-[#1e3a5f]">{item.value || "N/A"}</p>
+            <small className="text-[13px] text-muted">{item.label}</small>
+            <p className="text-sm font-medium text-ink">{item.value || "N/A"}</p>
           </div>
         </div>
       ))}

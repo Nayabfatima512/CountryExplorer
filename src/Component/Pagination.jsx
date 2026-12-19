@@ -1,10 +1,10 @@
 import { useContext } from "react";
-import { countryContext } from "./MainContext";
+import { countryContext } from "../AppContext";
 
 export default function Pagination({ hasNext }) {
   const { page, setPage } = useContext(countryContext);
 
-  const btn ="rounded-full border border-[#e3ebf2] bg-blue-950 px-4 py-2 text-xs  text-white font-semibold disabled:cursor-not-allowed disabled:opacity-30";
+  const btn ="rounded-full border border-line bg-blue-950 px-4 py-2 text-xs  text-white font-semibold disabled:cursor-not-allowed disabled:opacity-30";
 
   return (
     <div className="mx-auto flex max-w-[1200px] items-center justify-center gap-3 px-5 pb-10 pt-6">

@@ -1,6 +1,6 @@
 import CountryCard from "./CountryCard";
 import { useContext, useEffect, useState } from "react"
-import { countryContext } from "./MainContext";
+import { countryContext } from "../AppContext";
 import Pagination from "./Pagination";
 
 
