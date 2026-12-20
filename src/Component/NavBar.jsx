@@ -1,4 +1,5 @@
-import useTheam from "../hooks/usetheam";
+import useTheam from "../hooks/useTheam";
+
 
 export default function NavBar() {
   const {theam,setTheam} = useTheam();
